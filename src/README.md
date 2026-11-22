@@ -6,9 +6,27 @@ ASTERIA is an Electron desktop prototype for exploring SPHEREx time-domain obser
 
 ```sh
 cd src
-npm install
+npm ci
 npm start
 ```
+
+## Install with Homebrew (macOS, Linux, or WSL 2)
+
+Install the formula from the ASTERIA tap:
+
+```sh
+brew update
+brew tap quantal-universe-tools/asteria
+brew trust --formula quantal-universe-tools/asteria/asteria
+brew install quantal-universe-tools/asteria/asteria
+asteria
+```
+
+`brew trust --formula` trusts only the ASTERIA formula. On Linux, install Electron's system runtime libraries for your distribution and use a graphical session. WSL users need WSL 2 with WSLg enabled. See [Homebrew's Linux/WSL guide](https://docs.brew.sh/Homebrew-on-Linux).
+
+To check the installed package version, run `asteria --version`.
+
+**Windows:** Homebrew's formula is not for native Windows. Follow [homebrew-installation.md](homebrew-installation.md) for Windows setup instructions. WSL 2 users can use the Homebrew commands above inside their Linux distribution.
 
 The app needs an internet connection to query IRSA and the external catalog/image services. Open the **Detailed sky map** to search for a target or enter coordinates. Select a target, then use **Load image cutouts** to request real calibrated SPHEREx images. Network coverage, archive availability, and DNS behavior vary by target and environment.
 
