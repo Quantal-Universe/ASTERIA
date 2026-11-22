@@ -19,7 +19,9 @@ npm --version
 If either command is not found, install Git and Node.js (the LTS release) with winget:
 
 ```powershell
+winget install --id Git.Git --exact
 winget install --id OpenJS.NodeJS.LTS --exact
+```
 
 Close and reopen PowerShell after installation so the new commands are on `PATH`.
 
